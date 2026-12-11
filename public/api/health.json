@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "last_successful_run_utc": "2026-12-10T16:54:59.017962+00:00",
+  "last_successful_run_utc": "2026-12-11T18:13:06.313422+00:00",
   "total_records": 190,
   "mutations_this_run": 0,
   "circuit_breaker": {
