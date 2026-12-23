@@ -1,6 +1,6 @@
 {
   "status": "healthy",
-  "last_successful_run_utc": "2026-12-22T08:55:13.717391+00:00",
+  "last_successful_run_utc": "2026-12-23T08:50:00.168923+00:00",
   "total_records": 190,
   "mutations_this_run": 0,
   "circuit_breaker": {
@@ -82,11 +82,10 @@
   ],
   "adapters_summary": {
     "total_discovered": 71,
-    "active_contributors": [
-      "AR_AGN"
-    ],
+    "active_contributors": [],
     "empty_or_scaffolds": [
       "TW_HISTORICA",
+      "AR_AGN",
       "GLOBAL_AROLSEN",
       "GLOBAL_BIS",
       "GLOBAL_OSA",
@@ -159,6 +158,6 @@
     ],
     "failed_adapters": []
   },
-  "active_pipeline_count": 1,
+  "active_pipeline_count": 0,
   "maintainer_mode": "Solo-Maintainer-Audited"
 }
